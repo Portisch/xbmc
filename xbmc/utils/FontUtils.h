@@ -43,7 +43,7 @@ std::string GetSystemFontPath(const std::string& filename);
  *         in case of font collection (.ttc) will take the family name of all fonts
  *  \param buffer The font data
  *  \param familyNames The font family names
- *  \return True if success, otherwise false when an error occurs
+ *  \return True if at least one family name was found, otherwise false
  */
 bool GetFontFamilyNames(const std::vector<uint8_t>& buffer, std::set<std::string>& familyNames);
 
@@ -52,7 +52,7 @@ bool GetFontFamilyNames(const std::vector<uint8_t>& buffer, std::set<std::string
  *         in case of font collection (.ttc) will take the family name of all fonts
  *  \param filepath The path where read the font data
  *  \param familyNames The font family names
- *  \return True if success, otherwise false when an error occurs
+ *  \return True if at least one family name was found, otherwise false
  */
 bool GetFontFamilyNames(const std::string& filepath, std::set<std::string>& familyNames);
 
